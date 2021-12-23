@@ -160,11 +160,15 @@ In order to develop the test cases, I have created a class called CertificationT
 
 Now, a table putting some test cases performed. For simplicity I joined 1 and 2 tables of testing, joining both on only one. I have used each use strategy: take some important values, and gotten a good coverage, more than 75%, which was the minimum required. Also I took into account the error-guessing values said above, even though I could not implement it. 
 
-![tablita_tests]()
+![tablita_tests](https://i.ibb.co/TTVd9tW/TABLA.png)
+
+If you cannot see well the picture click [here](https://ibb.co/4f63hp1)
 
 Also, some information about this test class, with the tests done
 
-![some_tests]()
+![some_tests](https://i.ibb.co/CvpKXPD/TEST.png)
+
+If you cannot see well the picture click [here](https://ibb.co/92mHfZS)
 
 The first corresponds to a test that certificates a program with that parameters put. The second is the inverse: returns false if that values are set to a program certification. Last one refers to the case we put values outside the intervals we established before: the exception developed, InvalidException, will be raised, and we finish the test returning false.
 
@@ -175,13 +179,18 @@ Thanks to the Jacoco and Surefire plugins, reports are automatically generated, 
 
 While looking at this picture we can see a bit what happened:
 
-![txt_eclipse]()
+![txt_eclipse](https://i.ibb.co/5Kgk7BJ/OUTPUT-ECLIPSE.png)
+
+If you cannot see well the picture click [here](https://ibb.co/NTdr4ZG)
 
 These results indicate if the certificate would be conceded, if the quality is equal or greater than 3. If not, it would not conceed it, printing the program is NOT certified and returning false. If it was an exception, the test finalizes printing we put a value outside the intervals, printing the program is NOT certified at all, and returning false (no certification)
 
 Also when we run the jUnit tool to get the coverage, we get some results of the tests we have done:
 
-![foto_junit1]()
-![foto_junit2]()
+![foto_junit1](https://i.ibb.co/5LPTyfL/JUNIT-1.png)
+
+![foto_junit2](https://i.ibb.co/M1WbSbd/JUNIT-2.png)
+
+If you cannot see well the pictures click [here](https://ibb.co/L13SW21) and [here](https://ibb.co/GMBXpXm)
 
  ***NOTE:** Again, in order to see in more detail this testing, go to **Exercise_3/target/site/index.html**
